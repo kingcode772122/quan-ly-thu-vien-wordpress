@@ -1,0 +1,325 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Net\\apithuvien\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\controllers\\verifycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\controllers\\verifycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\controllers\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\controllers\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\services\\elasticservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\services\\elasticservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\apithuvien.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\apithuvien.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\firebase-adminsdk.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\firebase-adminsdk.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\controllers\\settingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\controllers\\settingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\models\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\models\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|f:\\net\\apithuvien\\apithuvien\\models\\bookauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33706C02-AA60-47A9-9EDA-84C649F52C51}|apithuvien\\apithuvien.csproj|solutionrelative:apithuvien\\models\\bookauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ElasticService.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Services\\ElasticService.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Services\\ElasticService.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Services\\ElasticService.cs",
+              "RelativeToolTip": "apithuvien\\Services\\ElasticService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:51:25.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Controllers\\CategoriesController.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "apithuvien\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T05:07:27.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SettingsController.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Controllers\\SettingsController.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Controllers\\SettingsController.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Controllers\\SettingsController.cs",
+              "RelativeToolTip": "apithuvien\\Controllers\\SettingsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T08:09:20.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Book.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Models\\Book.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Models\\Book.cs",
+              "RelativeToolTip": "apithuvien\\Models\\Book.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAxwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T04:30:28.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Controllers\\BooksController.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "apithuvien\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAADwvwYBAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T12:55:26.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoansController.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Controllers\\LoansController.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Controllers\\LoansController.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Controllers\\LoansController.cs",
+              "RelativeToolTip": "apithuvien\\Controllers\\LoansController.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAAAOIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T12:55:17.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VerifyController.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Controllers\\VerifyController.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Controllers\\VerifyController.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Controllers\\VerifyController.cs",
+              "RelativeToolTip": "apithuvien\\Controllers\\VerifyController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T05:12:30.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Program.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Program.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Program.cs",
+              "RelativeToolTip": "apithuvien\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:28:30.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "apithuvien.csproj",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\apithuvien.csproj",
+              "RelativeDocumentMoniker": "apithuvien\\apithuvien.csproj",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\apithuvien.csproj",
+              "RelativeToolTip": "apithuvien\\apithuvien.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-15T08:50:25.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "firebase-adminsdk.json",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\firebase-adminsdk.json",
+              "RelativeDocumentMoniker": "apithuvien\\firebase-adminsdk.json",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\firebase-adminsdk.json",
+              "RelativeToolTip": "apithuvien\\firebase-adminsdk.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-14T09:28:47.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MembersController.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Controllers\\MembersController.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Controllers\\MembersController.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Controllers\\MembersController.cs",
+              "RelativeToolTip": "apithuvien\\Controllers\\MembersController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAMUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T04:28:44.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\appsettings.json",
+              "RelativeDocumentMoniker": "apithuvien\\appsettings.json",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\appsettings.json",
+              "RelativeToolTip": "apithuvien\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-08T05:09:04.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NotificationsController.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Controllers\\NotificationsController.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Controllers\\NotificationsController.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Controllers\\NotificationsController.cs",
+              "RelativeToolTip": "apithuvien\\Controllers\\NotificationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T15:47:29.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Member.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Models\\Member.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Models\\Member.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Models\\Member.cs",
+              "RelativeToolTip": "apithuvien\\Models\\Member.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAA1wFcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T04:01:52.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Review.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Models\\Review.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Models\\Review.cs",
+              "RelativeToolTip": "apithuvien\\Models\\Review.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwA8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:13:19.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Models\\Reservation.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Models\\Reservation.cs",
+              "RelativeToolTip": "apithuvien\\Models\\Reservation.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA7wCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T08:28:11.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Setting.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Models\\Setting.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Models\\Setting.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Models\\Setting.cs",
+              "RelativeToolTip": "apithuvien\\Models\\Setting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T08:08:06.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BookAuthor.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Models\\BookAuthor.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Models\\BookAuthor.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Models\\BookAuthor.cs",
+              "RelativeToolTip": "apithuvien\\Models\\BookAuthor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:11:13.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LibraryContext.cs",
+              "DocumentMoniker": "F:\\Net\\apithuvien\\apithuvien\\Data\\LibraryContext.cs",
+              "RelativeDocumentMoniker": "apithuvien\\Data\\LibraryContext.cs",
+              "ToolTip": "F:\\Net\\apithuvien\\apithuvien\\Data\\LibraryContext.cs",
+              "RelativeToolTip": "apithuvien\\Data\\LibraryContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA7wBUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T04:30:43.934Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
